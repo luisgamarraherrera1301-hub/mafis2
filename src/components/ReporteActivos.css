@@ -1,0 +1,116 @@
+.cuerpo1 {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(to right, #0066CC, #00A357);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  margin: 0;
+  color: #333;
+}
+
+.container {
+  background: #fff;
+  border-radius: 8px;
+  width: 400px;
+  padding: 30px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+}
+
+.header {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.logo {
+  background: #fff;
+  color: #55bd41;
+  font-weight: bold;
+  border: 2px solid #25c24c;
+  border-radius: 50%;
+  width: 60px;
+  height: 60px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 0 auto 10px;
+}
+
+h1 {
+  color: #09b44b;
+  margin-bottom: 5px;
+}
+
+.report-form label {
+  display: block;
+  font-weight: 600;
+  margin-top: 15px;
+  margin-bottom: 5px;
+}
+
+input, textarea {
+  width: 100%;
+  padding: 10px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+  box-sizing: border-box;
+}
+
+textarea {
+  resize: none;
+}
+
+.prioridad {
+  display: flex;
+  justify-content: space-between;
+  margin: 10px 0;
+}
+
+.upload-area {
+  border: 2px dashed #ccc;
+  text-align: center;
+  padding: 20px;
+  border-radius: 8px;
+  background-color: #f9f9f9;
+  cursor: pointer;
+}
+
+.upload-area:hover {
+  background-color: #eef;
+}
+
+.upload-area input[type="file"] {
+  display: none;
+}
+
+.format {
+  font-size: 0.8em;
+  color: gray;
+}
+
+.buttons {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 20px;
+}
+
+.cancel, .submit {
+  border: none;
+  border-radius: 5px;
+  padding: 10px 15px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.cancel {
+  background-color: #ccc;
+}
+
+.submit {
+  background-color: #0077b6;
+  color: white;
+}
+
+.submit:hover {
+  background-color: #0096c7;
+}
